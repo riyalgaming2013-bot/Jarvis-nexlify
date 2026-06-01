@@ -1,0 +1,35 @@
+{
+  "entities": {
+    "User": {
+      "title": "User",
+      "description": "User profile, preferences and saved state",
+      "type": "object",
+      "properties": {
+        "email": { "type": "string" },
+        "displayName": { "type": "string" },
+        "photoURL": { "type": "string" },
+        "preferences": {
+          "type": "object",
+          "properties": {
+            "brightness": { "type": "number" },
+            "isMuted": { "type": "boolean" },
+            "isGestureMode": { "type": "boolean" }
+          }
+        },
+        "savedState": {
+          "type": "object",
+          "description": "Any saved state of the application for this user"
+        },
+        "createdAt": { "type": "number" },
+        "updatedAt": { "type": "number" }
+      },
+      "required": ["email", "displayName", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "users/{userId}": {
+      "schema": { "$ref": "#/entities/User" },
+      "description": "Contains user profiles"
+    }
+  }
+}

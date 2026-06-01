@@ -1,0 +1,9 @@
+{
+  "name": "Jarvis Live - Base44",
+  "description": "A conversational voice AI interface using Gemini 2.5 Live API with a modern Neon Pink aesthetic. Capable of executing simulated bridge actions.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera",
+    "geolocation"
+  ]
+}
